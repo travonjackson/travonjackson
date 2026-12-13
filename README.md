@@ -19,9 +19,25 @@ I help teams design AI agents that work safely with their Salesforce data. Most 
 
 ## Resources I use and recommend
 
-**Building with AI on Salesforce**
+**Salesforce agent skills**
 
-* [Salesforce agent skills](https://github.com/forcedotcom/sf-skills): Salesforce's curated skills for building apps with AI coding tools
+[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) is Salesforce's open library of agent skills and plugins. It works with Agentforce Vibes, Claude Code, Codex, Cursor, and any tool that supports skills: `npx skills add forcedotcom/sf-skills`.
+
+* Plugins
+  * [Salesforce Development](https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development): build, test, and deploy on the platform from your coding agent ([docs](https://developer.salesforce.com/docs/platform/salesforce-skills-plugins/guide/salesforce-development-overview.html))
+  * [Agent Development Life Cycle](https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc): build, deploy, test, and optimize Agentforce agents
+* Skills I reach for most
+  * [agentforce-generate](https://github.com/forcedotcom/sf-skills/tree/main/skills/agentforce-generate), [agentforce-test](https://github.com/forcedotcom/sf-skills/tree/main/skills/agentforce-test), and [agentforce-observe](https://github.com/forcedotcom/sf-skills/tree/main/skills/agentforce-observe): author, test, and monitor Agentforce agents
+  * [experience-app-mcp-generate](https://github.com/forcedotcom/sf-skills/tree/main/skills/experience-app-mcp-generate) and [platform-mcp-tool-widget-coordinate](https://github.com/forcedotcom/sf-skills/tree/main/skills/platform-mcp-tool-widget-coordinate): build custom hosted MCP servers and rich widgets for their tool results
+  * [integration-connectivity-connected-app-configure](https://github.com/forcedotcom/sf-skills/tree/main/skills/integration-connectivity-connected-app-configure): OAuth, Connected Apps, and External Client Apps
+  * [platform-permission-set-generate](https://github.com/forcedotcom/sf-skills/tree/main/skills/platform-permission-set-generate): permission sets with object and field level security
+  * [platform-tracing-agentforce-configure](https://github.com/forcedotcom/sf-skills/tree/main/skills/platform-tracing-agentforce-configure): send Agentforce trace spans to Data Cloud
+* Packages on npm
+  * [@salesforce/afv-skills](https://www.npmjs.com/package/@salesforce/afv-skills): the skills library as a package
+  * [@salesforce/ui-bundle-template-app-react-sample-b2e](https://www.npmjs.com/package/@salesforce/ui-bundle-template-app-react-sample-b2e) and [@salesforce/ui-bundle-template-app-react-sample-b2x](https://www.npmjs.com/package/@salesforce/ui-bundle-template-app-react-sample-b2x): sample React apps on Salesforce, for employees and for external users
+
+**Building agents on Salesforce**
+
 * [Agent Script Recipes](https://github.com/trailheadapps/agent-script-recipes): short, readable Agentforce Agent Script examples
 * [Agentforce Developer Guide](https://developer.salesforce.com/docs/einstein/genai/guide/get-started-agents.html)
 
